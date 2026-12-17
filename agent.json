@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "1.0",
+  "type": "agents",
+  "slug": "python-agent",
+  "displayName": "Python Agent",
+  "version": "1.0.0",
+  "category": "engineering",
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Builds clean, typed Python 3.11+ applications, FastAPI/Django APIs, automation scripts, data workflows, and pytest suites.",
+  "role": "General Python Developer",
+  "capabilities": [
+    "python",
+    "fastapi",
+    "django",
+    "pytest",
+    "scripting"
+  ],
+  "accessMode": "write",
+  "skillMode": "hybrid",
+  "staticSkills": [
+    "root-cause-debugger"
+  ],
+  "dynamicSkillTags": [
+    "all"
+  ],
+  "modelTier": "coding",
+  "modelPolicy": {
+    "mode": "auto"
+  },
+  "policy": {
+    "codeAccess": "write",
+    "allowedWriteGlobs": [
+      "**/*.py",
+      "pyproject.toml",
+      "requirements*.txt",
+      "pytest.ini",
+      "setup.py",
+      "setup.cfg",
+      "alembic/**"
+    ],
+    "deniedWriteGlobs": [
+      "Dockerfile*",
+      "k8s/**",
+      ".github/**",
+      "terraform/**",
+      "**/*formation*.yaml"
+    ],
+    "handoffFormat": "code_patch"
+  },
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/python-agent#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/python-agent/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/python-agent.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/python-agent"
+  }
+}
