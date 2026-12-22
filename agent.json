@@ -62,5 +62,6 @@
     "directory": "",
     "branch": "main",
     "browseUrl": "https://github.com/OstroCowork/python-agent"
-  }
+  },
+  "agentType": "backend_developer"
 }
